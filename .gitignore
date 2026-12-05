@@ -1,0 +1,26 @@
+# Sensitive Telegram session & user data (NEVER commit)
+*.session
+*.session-journal
+config.json
+library.json
+saved_messages.json
+
+# Python / Virtualenvs
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Go build artifacts
+tg-tui
+*.exe
+*.out
+
+# Media / Downloads / Temp
+*.part
+*.mp4
+*.mkv
+*.jpg
+*.png
+.cache/
